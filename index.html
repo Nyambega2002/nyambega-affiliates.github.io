@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Joseph's Affiliate Hub</title>
+  <meta name="description" content="Honest product reviews, guides, and deals on the best tools and resources to help you save time, earn more, and level up your lifestyle." />
+
+  <!-- Basic styling (tiny and responsive) -->
+  <style>
+    :root{--accent:#0b75f2;--dark:#111;--muted:#666}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, Arial, sans-serif; margin:0; color:var(--dark); background:#f6f8fb}
+    header{background:#0b1220;color:#fff;padding:18px 16px}
+    .wrap{max-width:980px;margin:20px auto;padding:0 16px}
+    nav{display:flex;gap:12px;align-items:center;justify-content:center}
+    nav a{color:#dbe8ff;text-decoration:none;padding:6px 10px;border-radius:6px;font-weight:600}
+    nav a.active{background:rgba(255,255,255,0.06)}
+    h1{margin:0;font-size:20px}
+
+    main{background:#fff;border-radius:12px;padding:20px;margin-top:16px;box-shadow:0 6px 20px rgba(16,24,40,0.06)}
+    .grid{display:grid;grid-template-columns:1fr;gap:16px}
+    .card{border:1px solid #eef2f7;padding:14px;border-radius:10px;background:#fff}
+    .btn{display:inline-block;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:700}
+    .btn-primary{background:var(--accent);color:#fff}
+    .btn-ghost{background:transparent;border:1px solid #eef2f7;color:var(--accent)}
+
+    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px;padding:18px 0}
+
+    /* responsive */
+    @media(min-width:720px){
+      .grid-2{display:grid;grid-template-columns:1fr 360px;gap:18px}
+      nav{justify-content:flex-start}
+    }
+
+    /* simple blog list */
+    .post-list{display:flex;flex-direction:column;gap:12px}
+    .post-title{font-weight:700}
+
+    .small{font-size:13px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap" style="display:flex;align-items:center;gap:12px;justify-content:space-between">
+      <div>
+        <h1>Joseph's Affiliate Hub</h1>
+        <div class="small">Honest reviews, smart picks, and deals that actually help.</div>
+      </div>
+      <nav id="nav">
+        <a href="#home" data-target="home" class="active">Home</a>
+        <a href="#reviews" data-target="reviews">Reviews</a>
+        <a href="#deals" data-target="deals">Best Deals</a>
+        <a href="#blog" data-target="blog">Blog</a>
+        <a href="#contact" data-target="contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <main id="content">
+
+      <!-- HOME -->
+      <section id="home" class="grid-2">
+        <div>
+          <div class="card">
+            <h2>Welcome — start your affiliate grind</h2>
+            <p>I'm Joseph. This site is where I test tools, write honest reviews, and share deals that actually help you save time or make money. Below is a featured product to get started.</p>
+
+            <h3>🔥 Featured: Time‑Saver Tool</h3>
+            <p class="small">A short 1–2 sentence benefit-driven blurb about the product. Use real experience — the more specific, the better.</p>
+            <p><a class="btn btn-primary" href="YOUR_AFFILIATE_LINK_HERE" target="_blank" rel="noopener">Grab the Deal</a></p>
+            <p class="small">Tip: Replace <code>YOUR_AFFILIATE_LINK_HERE</code> with your affiliate URL.</p>
+          </div>
+
+          <div class="card" style="margin-top:12px">
+            <h3>Start Here — Quick Content Ideas</h3>
+            <ul class="small">
+              <li>Short review posts: "Why I use X (and who it's for)"</li>
+              <li>Comparison posts: "Top 5 tools for Y in 2025"</li>
+              <li>How-to guides: "How to set up X and save Y hours"</li>
+            </ul>
+          </div>
+        </div>
+
+        <aside>
+          <div class="card">
+            <h4>Resources</h4>
+            <ul class="small">
+              <li>Affiliate programs: Amazon, ClickBank, Impact</li>
+              <li>Link shorteners + tracking: Bitly</li>
+              <li>Email capture: Form provider (MailerLite, ConvertKit)</li>
+            </ul>
+            <p style="margin-top:10px"><a class="btn btn-ghost" href="#blog" data-target="blog">Read the blog</a></p>
+          </div>
+        </aside>
+      </section>
+
+      <!-- REVIEWS -->
+      <section id="reviews" style="margin-top:18px">
+        <h2>Reviews</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Tool &mdash; Honest Review</h3>
+            <p class="small">Short summary: what it does, who it's good for, one real pro and one real con.</p>
+            <p><a class="btn btn-primary" href="YOUR_AFFILIATE_LINK_HERE" target="_blank" rel="noopener">Buy / Try</a></p>
+          </article>
+
+          <article class="card">
+            <h3>Gadget &mdash; Quick Take</h3>
+            <p class="small">Short summary + key specs. Keep it skimmable with bullet points.</p>
+            <p><a class="btn btn-primary" href="YOUR_AFFILIATE_LINK_HERE" target="_blank" rel="noopener">Get it</a></p>
+          </article>
+        </div>
+      </section>
+
+      <!-- DEALS -->
+      <section id="deals" style="margin-top:18px">
+        <h2>Best Deals</h2>
+        <div class="grid">
+          <div class="card">
+            <h4>Deal — Product A</h4>
+            <p class="small">Short benefit statement + price context.</p>
+            <p><a class="btn btn-primary" href="YOUR_AFFILIATE_LINK_HERE" target="_blank" rel="noopener">Claim Deal</a></p>
+          </div>
+
+          <div class="card">
+            <h4>Deal — Product B</h4>
+            <p class="small">Why this deal matters.</p>
+            <p><a class="btn btn-primary" href="YOUR_AFFILIATE_LINK_HERE" target="_blank" rel="noopener">Claim Deal</a></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOG (simple client-side posts) -->
+      <section id="blog" style="margin-top:18px">
+        <h2>Blog</h2>
+        <div class="card">
+          <div id="posts" class="post-list">
+            <!-- JS will render posts here from the samplePosts array -->
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" style="margin-top:18px">
+        <h2>Contact</h2>
+        <div class="card">
+          <p class="small">Have a question, collab, or want a sponsored review? Drop a message.</p>
+
+          <!-- NOTE: GitHub Pages can't process forms on its own. Use Formspree/Getform or link to email. -->
+          <form action="FORM_ACTION" method="POST">
+            <div style="display:flex;flex-direction:column;gap:8px">
+              <input name="name" placeholder="Your name" required style="padding:10px;border-radius:8px;border:1px solid #e8eef7" />
+              <input name="email" placeholder="you@example.com" required style="padding:10px;border-radius:8px;border:1px solid #e8eef7" />
+              <textarea name="message" placeholder="What do you need?" rows="4" style="padding:10px;border-radius:8px;border:1px solid #e8eef7"></textarea>
+              <div style="display:flex;gap:8px;justify-content:flex-end">
+                <button type="submit" class="btn btn-primary">Send</button>
+              </div>
+            </div>
+          </form>
+
+        </div>
+      </section>
+
+      <footer>
+        <div class="small">© 2025 Joseph's Affiliate Hub • Built with GitHub Pages</div>
+      </footer>
+
+    </main>
+  </div>
+
+  <!-- Minimal client-side script: nav + blog rendering -->
+  <script>
+    // Simple nav highlighting + hash navigation
+    (function(){
+      const nav = document.getElementById('nav');
+      const links = nav.querySelectorAll('a');
+      function setActive(target){
+        links.forEach(a=>a.classList.toggle('active', a.dataset.target===target));
+      }
+      function goToHash(){
+        const hash = location.hash.replace('#','') || 'home';
+        const targetEl = document.getElementById(hash);
+        if(targetEl) targetEl.scrollIntoView({behavior:'smooth'});
+        setActive(hash);
+      }
+      window.addEventListener('hashchange', goToHash);
+      links.forEach(a=>a.addEventListener('click', e=>{e.preventDefault(); location.hash = a.dataset.target;}));
+      // initial
+      goToHash();
+    })();
+
+    // Sample client-side posts (easy way to add content without multiple files)
+    const samplePosts = [
+      {id:1, title:'Best free tools to start your online hustle', excerpt:'A short guide to free tools that help you start without spending cash.'},
+      {id:2, title:'How I picked the right mic for my videos', excerpt:'Quick tips on features that actually matter when buying a mic.'},
+      {id:3, title:'Fiverr vs Upwork — which to choose in 2025?', excerpt:'A practical comparison if you want to freelancing platforms.'}
+    ];
+
+    function renderPosts(){
+      const root = document.getElementById('posts');
+      root.innerHTML = '';
+      samplePosts.forEach(p=>{
+        const el = document.createElement('div'); el.className='card';
+        el.innerHTML = `<div><div class="post-title">${p.title}</div><div class="small" style="margin-top:8px">${p.excerpt}</div><p style="margin-top:10px"><a class='btn btn-ghost' href='#' data-id='${p.id}'>Read</a> <a class='btn btn-primary' href='YOUR_AFFILIATE_LINK_HERE' target='_blank' rel='noopener'>Check Product</a></p></div>`;
+        root.appendChild(el);
+      });
+      // Read button could open a modal or link to a dedicated post file if you later create one.
+    }
+    renderPosts();
+  </script>
+</body>
+</html>
